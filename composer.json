@@ -1,0 +1,13 @@
+{
+  "name": "rabiatul/perpustakaan",
+  "description": "Proyek perpustakaan OOP PHP dengan PSR-4 autoloading",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}
